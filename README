@@ -1,0 +1,41 @@
+1. Run program
+    Make sure all .py and .json files are in same folder
+    Run program by executing python main.py
+
+2.0 Features
+    User registration and login
+    View all products
+    Search products
+    Add products to cart
+    View cart with total price
+    Remove products from cart
+    Checkout
+    View personal order history
+
+2.1 Admin Features
+    Admin login
+    Add new products
+    Remove products
+    View all products
+
+2.2 General
+    Storing data using JSON files
+    Input
+    Output
+    Menu
+
+3. How Data Is Stored
+
+    users.json
+        Stores registered usernames and passwords
+    products.json
+        Stores product - ID, name, price, and stock.
+    cart.json
+        Stores shopping cart data for each user.
+    orders.json
+        Stores order history including order ID, date, items, and total price.
+
+4. Known Limitations
+    No graphical user interface.
+    No encryption for stored passwords
+    Single-user execution at a time
